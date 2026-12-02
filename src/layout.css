@@ -5,3 +5,7 @@
 body {
   background-color: aqua;
 }
+
+h1 {
+  font-size: 5vw;
+}
